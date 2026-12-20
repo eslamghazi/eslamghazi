@@ -1,19 +1,93 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Eslam Gamal Ghazi
-==========================================================================================================================================
+# Eslam Gamal Ghazi
 
-Full Stack .Net, GIS Developer
-------------------------------
+**Full Stack .NET Developer | Enterprise Applications & GIS Solutions**
 
-Full-Stack .NET & GIS Developer with 3+ years of experience building scalable web applications | ASP.NET Core • Angular • next js • React js • Ionic • TypeScript • Tailwind • bootstrap • nest js • ArcMap • ArcGIS Pro • ESRI JavaScript API
+Cairo, Egypt · [Portfolio](https://eslamghazi.vercel.app) · [LinkedIn](https://www.linkedin.com/in/eslam-gamal-ghazi) · [eslamghazi2001@gmail.com](mailto:eslamghazi2001@gmail.com)
 
-* 🌍  I'm based in Cairo, Egypt
-* 🖥️  See my portfolio at [My Portofolio](http://eslamghazi.vercel.app/)
-* ✉️  You can contact me at [eslamghazi2001@gmail.com](mailto:eslamghazi2001@gmail.com)
+Full Stack .NET Developer with 5+ years of hands-on experience building enterprise web and GIS applications for large-scale clients. Specializing in ASP.NET Core and NestJS back ends, microservices, geospatial systems (ArcGIS/ESRI), workflow automation, and AI integration (LLMs, RAG, MCP). Self-taught engineer from a healthcare background, bringing domain expertise to health-tech and education platforms.
 
-<p align="left">
-<a href="https://dotnet.microsoft.com/en-us/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dot-net-colored.svg" alt=".NET" title=".NET" width="36" height="36" /></a><a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg" alt="C#" title="C#" width="36" height="36" /></a><a href="https://angular.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/angularjs-colored.svg" alt="Angular" title="Angular" width="36" height="36" /></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored-dark.svg" alt="NextJs" title="NextJs" width="36" height="36" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" alt="TypeScript" title="TypeScript" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" alt="TailwindCSS" title="TailwindCSS" width="36" height="36" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" alt="Bootstrap" title="Bootstrap" width="36" height="36" /></a><a href="https://sass-lang.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" alt="Sass" title="Sass" width="36" height="36" /></a><a href="https://docs.nestjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nestjs-colored.svg" alt="NestJS" title="NestJS" width="36" height="36" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" alt="NodeJS" title="NodeJS" width="36" height="36" /></a><a href="https://supabase.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg" alt="Supabase" title="Supabase" width="36" height="36" /></a><a href="https://laravel.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/laravel-colored.svg" alt="Laravel" title="Laravel" width="36" height="36" /></a><a href="https://wordpress.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/wordpress-colored.svg" alt="Wordpress" title="Wordpress" width="36" height="36" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a>
-</p>
+## Experience
 
-### Socials
+### Full Stack .NET & GIS Developer — Esri Technologies / Azrar El-Teqnih
 
-<p align="left"> <a href="https://www.linkedin.com/in/eslam-gamal-ghazi" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a> <a href="https://www.facebook.com/eslam.ghazi.7" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" alt="Facebook" title="Facebook" /> </picture> </a> <a href="https://www.github.com/eslamghazi" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a></p>
+*Riyadh, KSA (Remote) · Nov 2023 – Present*
+
+- Designed and implemented an enterprise-level land management system for a Saudi national water utility, supporting centralized geospatial asset management across nationwide infrastructure operations used by 5+ departments.
+- Built enterprise GIS web applications with Angular, ArcGIS JavaScript API and ArcGIS Server to visualize and manage geospatial assets at scale.
+- Architected 8+ .NET microservices to support scalable geospatial processing and enterprise workflows.
+- Automated 15+ approval workflows and task assignment using Camunda BPM, cutting manual handling time by ~40% across departments.
+- Implemented Keycloak role-based authentication (RBAC) across 8+ services, centralizing user management and security.
+
+### Full Stack .NET & GIS Developer — AlSeraj-Soft
+
+*Riyadh, KSA (Remote, Part-Time) · Nov 2022 – Jul 2023*
+
+- Developed and maintained 3+ web applications using C#, .NET Core, SQL Server, Angular, TypeScript, and ESRI JavaScript API.
+- Integrated ArcGIS Server mapping solutions to enhance GIS functionality in enterprise web platforms.
+- Built 60+ REST API endpoints connecting frontend and backend services across 3+ concurrent projects.
+
+### Full Stack Developer — Freelance
+
+*Remote · Jul 2021 – Nov 2022*
+
+- Delivered 5+ full-stack GIS projects for real-estate clients using C#, ASP.NET Core API, SQL Server, React, and Ionic for mobile.
+- Integrated ESRI geospatial functionalities and mapping layers to improve project outcomes.
+- Managed full project lifecycle: requirements gathering, development, deployment, and client feedback.
+
+## Skills
+
+| | |
+| --- | --- |
+| **Backend** | C#, ASP.NET Core, NestJS, Microservices, REST APIs, EF Core, Prisma |
+| **AI & LLMs** | LLMs (GPT, Llama), RAG, pgvector, AI Agents, MCP, Whisper, AI Coding Tools |
+| **Frontend** | Angular, React, Next.js, TypeScript, JavaScript, HTML/CSS, Tailwind CSS |
+| **GIS / Mapping** | ArcGIS JS API, ArcGIS Server, ArcGIS Pro, ArcMap, ESRI Stack, Geo DB |
+| **Database** | SQL Server, PostgreSQL, Relational Modeling |
+| **Auth & BPM** | Keycloak (RBAC / OAuth2), Camunda BPM, JWT Authentication |
+| **Mobile** | Ionic React, Responsive Web Design, QR Code Verification |
+| **DevOps** | Git, GitHub, Cloud Deployment |
+| **Architecture** | Clean Architecture, SignalR, WebSockets, Redis, Unit Testing |
+
+## Projects
+
+### Faculty of Nursing Digital Transformation — Kafr El-Sheikh University
+
+*Key systems · Web & mobile*
+
+- Advising portal for 4,000+ students: course registration, grades, exams, attendance, meeting requests.
+- Internship system for 1,800+ interns: AI face-recognition attendance, auto rosters, leaves, QR ID cards.
+- Skills center for 2,400+ trainees: enrollment, attendance, instructor tracking, QR-verified certificates.
+- Student & graduate affairs portal for 3,000+ users: transcript-based certificates, smart booking.
+
+Stack: NestJS · Ionic React · TypeScript · PostgreSQL · Prisma · AI Face Recognition · QR Codes
+
+### Blink-Cam — E-commerce & training platform
+
+*Security products & technician courses*
+
+- Large e-commerce platform for security hardware: .NET microservices backend plus Ionic mobile apps.
+- Built-in courses system for training technicians on camera setup, wiring, and configuration.
+
+Stack: .NET Microservices · ASP.NET Core · Angular · Ionic · SQL Server · EF Core · Keycloak · SignalR
+
+### Clinova — Full stack · Medical practice management system
+
+- Clinic system: patients, appointments, records, prescriptions, billing, multi-doctor RBAC, reminders.
+- Staff attendance & leave with AI face-print sign-in (local model) and built-in mobile biometrics.
+- Nexa AI assistant (GPT + local Llama, Whisper voice, RAG on pgvector) runs the clinic for every role.
+- 48+ MCP tools let owners, staff, and patients book, look up records, bill, and report from any AI.
+
+Stack: ASP.NET Core · Angular · SQL Server · PostgreSQL (pgvector) · OpenAI · Llama · Whisper · MCP
+
+## Education
+
+**Academic Diploma in Computer Science** — Cairo University, Faculty of Graduate Studies for Statistical Research · In progress
+
+**BSc Nursing (Bioinformatics Focus)** — Kafr El-Sheikh University · 2019 – 2023 · GPA 3.05, Very Good with Distinction
+
+## Contact
+
+- Portfolio: [eslamghazi.vercel.app](https://eslamghazi.vercel.app)
+- LinkedIn: [linkedin.com/in/eslam-gamal-ghazi](https://www.linkedin.com/in/eslam-gamal-ghazi)
+- Email: [eslamghazi2001@gmail.com](mailto:eslamghazi2001@gmail.com)
+- GitHub: [github.com/eslamghazi](https://github.com/eslamghazi)
