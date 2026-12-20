@@ -15,6 +15,7 @@ Full Stack .NET Developer in Cairo, building enterprise web applications for lar
 ## Education
 
 **Academic Diploma in Computer Science** — Cairo University, Faculty of Graduate Studies for Statistical Research
+
 Final semester, expected graduation January 2027
 
 **BSc Nursing (Bioinformatics Focus)** — Kafr El-Sheikh University · 2019 – 2023 · GPA 3.05, Very Good with Distinction
