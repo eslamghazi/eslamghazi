@@ -4,7 +4,7 @@
 
 Cairo, Egypt · [Portfolio](https://eslamghazi.vercel.app) · [LinkedIn](https://www.linkedin.com/in/eslam-gamal-ghazi) · [eslamghazi2001@gmail.com](mailto:eslamghazi2001@gmail.com)
 
-Full Stack .NET Developer with 5+ years of hands-on experience building enterprise web and GIS applications for large-scale clients. Specializing in ASP.NET Core and NestJS back ends, microservices, geospatial systems (ArcGIS/ESRI), workflow automation, and AI integration (LLMs, RAG, MCP). Self-taught engineer from a healthcare background, bringing domain expertise to health-tech and education platforms.
+Full Stack .NET Developer with 5+ years of hands-on experience building scalable enterprise web applications for large-scale clients. Specializing in ASP.NET Core and NestJS back ends, microservices, REST API design, workflow automation, modern frontend frameworks including Angular and React, and AI integration with LLMs, RAG, and MCP. Self-taught engineer from a healthcare background — bringing domain expertise to health-tech and education platforms.
 
 ## Experience
 
@@ -12,17 +12,16 @@ Full Stack .NET Developer with 5+ years of hands-on experience building enterpri
 
 *Riyadh, KSA (Remote) · Nov 2023 – Present*
 
-- Designed and implemented an enterprise-level land management system for a Saudi national water utility, supporting centralized geospatial asset management across nationwide infrastructure operations used by 5+ departments.
-- Built enterprise GIS web applications with Angular, ArcGIS JavaScript API and ArcGIS Server to visualize and manage geospatial assets at scale.
-- Architected 8+ .NET microservices to support scalable geospatial processing and enterprise workflows.
-- Automated 15+ approval workflows and task assignment using Camunda BPM, cutting manual handling time by ~40% across departments.
+- Designed and implemented an enterprise-level land management system for Saline Water Conversion Corporation (SWCC), one of Saudi Arabia's largest national utilities, used by 5+ departments across nationwide infrastructure, with Angular and ArcGIS JavaScript API mapping over .NET Core APIs.
+- Architected 8+ .NET microservices to support scalable data processing and enterprise workflows.
+- Automated 15+ approval workflows and task assignment using Camunda BPM, cutting manual handling time by ~40%.
 - Implemented Keycloak role-based authentication (RBAC) across 8+ services, centralizing user management and security.
 
 ### Full Stack .NET Developer — AlSeraj-Soft
 
 *Riyadh, KSA (Remote, Part-Time) · Nov 2022 – Jul 2023*
 
-- Developed and maintained 3+ web applications using C#, .NET Core, SQL Server, Angular, TypeScript, and ESRI JavaScript API.
+- Developed and maintained 3+ web applications using C#, .NET Core, SQL Server, Angular, and TypeScript.
 - Integrated ArcGIS Server mapping solutions to enhance GIS functionality in enterprise web platforms.
 - Built 60+ REST API endpoints connecting frontend and backend services across 3+ concurrent projects.
 
@@ -30,9 +29,9 @@ Full Stack .NET Developer with 5+ years of hands-on experience building enterpri
 
 *Remote · Jul 2021 – Nov 2022*
 
-- Delivered 5+ full-stack GIS projects for real-estate clients using C#, ASP.NET Core API, SQL Server, React, and Ionic for mobile.
-- Integrated ESRI geospatial functionalities and mapping layers to improve project outcomes.
-- Managed full project lifecycle: requirements gathering, development, deployment, and client feedback.
+- Delivered 5+ full-stack web and mobile projects for real-estate clients using C#, ASP.NET Core API, SQL Server, React, and Ionic.
+- Built interactive map-based UIs to visualize property and location data.
+- Managed full project lifecycle — requirements gathering, development, deployment, and client feedback.
 
 ## Skills
 
@@ -40,8 +39,7 @@ Full Stack .NET Developer with 5+ years of hands-on experience building enterpri
 | --- | --- |
 | **Backend** | C#, ASP.NET Core, NestJS, Microservices, REST APIs, EF Core, Prisma |
 | **AI & LLMs** | LLMs (GPT, Llama), RAG, pgvector, AI Agents, MCP, Whisper, AI Coding Tools |
-| **Frontend** | Angular, React, Next.js, TypeScript, JavaScript, HTML/CSS, Tailwind CSS |
-| **GIS / Mapping** | ArcGIS JS API, ArcGIS Server, ArcGIS Pro, ArcMap, ESRI Stack, Geo DB |
+| **Frontend** | Angular, React, Next.js, TypeScript, JavaScript, HTML/CSS, Tailwind CSS, ArcGIS JS API, ArcGIS Server |
 | **Database** | SQL Server, PostgreSQL, Relational Modeling |
 | **Auth & BPM** | Keycloak (RBAC / OAuth2), Camunda BPM, JWT Authentication |
 | **Mobile** | Ionic React, Responsive Web Design, QR Code Verification |
@@ -82,9 +80,10 @@ Stack: ASP.NET Core · Angular · SQL Server · PostgreSQL (pgvector) · OpenAI 
 
 ## Education
 
-**Academic Diploma in Computer Science** — Cairo University, Faculty of Graduate Studies for Statistical Research · In progress
+**Academic Diploma in Computer Science** — Cairo University, Faculty of Graduate Studies for Statistical Research • Cairo
+Final semester, expected graduation January 2027
 
-**BSc Nursing (Bioinformatics Focus)** — Kafr El-Sheikh University · 2019 – 2023 · GPA 3.05, Very Good with Distinction
+**Bachelor of Science in Nursing (Bioinformatics Focus) — GPA 3.05** — Kafr El-Sheikh University • Kafr El-Sheikh • Very Good with Distinction • 2019 – 2023
 
 ## Contact
 
