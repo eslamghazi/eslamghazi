@@ -1,6 +1,6 @@
 # Eslam Gamal Ghazi
 
-**Full Stack .NET Developer | Enterprise Applications & GIS Solutions**
+**Full Stack .NET Developer**
 
 Cairo, Egypt · [Portfolio](https://eslamghazi.vercel.app) · [LinkedIn](https://www.linkedin.com/in/eslam-gamal-ghazi) · [eslamghazi2001@gmail.com](mailto:eslamghazi2001@gmail.com)
 
@@ -8,7 +8,7 @@ Full Stack .NET Developer with 5+ years of hands-on experience building enterpri
 
 ## Experience
 
-### Full Stack .NET & GIS Developer — Esri Technologies / Azrar El-Teqnih
+### Full Stack .NET Developer — Azrar El-Teqnih
 
 *Riyadh, KSA (Remote) · Nov 2023 – Present*
 
@@ -18,7 +18,7 @@ Full Stack .NET Developer with 5+ years of hands-on experience building enterpri
 - Automated 15+ approval workflows and task assignment using Camunda BPM, cutting manual handling time by ~40% across departments.
 - Implemented Keycloak role-based authentication (RBAC) across 8+ services, centralizing user management and security.
 
-### Full Stack .NET & GIS Developer — AlSeraj-Soft
+### Full Stack .NET Developer — AlSeraj-Soft
 
 *Riyadh, KSA (Remote, Part-Time) · Nov 2022 – Jul 2023*
 
@@ -45,8 +45,9 @@ Full Stack .NET Developer with 5+ years of hands-on experience building enterpri
 | **Database** | SQL Server, PostgreSQL, Relational Modeling |
 | **Auth & BPM** | Keycloak (RBAC / OAuth2), Camunda BPM, JWT Authentication |
 | **Mobile** | Ionic React, Responsive Web Design, QR Code Verification |
-| **DevOps** | Git, GitHub, Cloud Deployment |
-| **Architecture** | Clean Architecture, SignalR, WebSockets, Redis, Unit Testing |
+| **DevOps** | Git, GitHub, Docker, CI/CD, Cloud Deployment |
+| **Architecture** | Clean Architecture, SOLID, SignalR, WebSockets, Redis, Unit Testing |
+| **Practices** | Agile/Scrum, Code Reviews |
 
 ## Projects
 
